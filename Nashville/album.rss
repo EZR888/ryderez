@@ -207,5 +207,5 @@
       <link>slides/P9300067.jpg</link>
       <media:thumbnail url="thumbs/P9300067.jpg" />
     </item>
-  </channel>
+  <item><title>IMG_3118</title><description /><link>slides/IMG_3118.jpeg</link><media:thumbnail url="thumbs/IMG_3118.jpeg" /></item><item><title>me-opry</title><description /><link>slides/me-opry.png</link><media:thumbnail url="thumbs/me-opry.png" /></item><item><title>IMG_3042</title><description /><link>slides/IMG_3042.jpeg</link><media:thumbnail url="thumbs/IMG_3042.jpeg" /></item><item><title>IMG_3045</title><description /><link>slides/IMG_3045.jpeg</link><media:thumbnail url="thumbs/IMG_3045.jpeg" /></item><item><title>IMG_3039</title><description /><link>slides/IMG_3039.jpeg</link><media:thumbnail url="thumbs/IMG_3039.jpeg" /></item></channel>
 </rss>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Bald Head Island</title>
     <description>Fall 2026</description>
@@ -28,12 +28,6 @@
       <media:thumbnail url="thumbs/P1030766_1.jpg" />
     </item>
     <item>
-      <title>P1030767</title>
-      <description></description>
-      <link>slides/P1030767.jpg</link>
-      <media:thumbnail url="thumbs/P1030767.jpg" />
-    </item>
-    <item>
       <title>LuLu the Dog. Bald Head Island, North Carolina</title>
       <description>LuLu the Dog. Bald Head Island, North Carolina</description>
       <link>slides/P1030768.jpg</link>
@@ -46,8 +40,8 @@
       <media:thumbnail url="thumbs/P1030769.jpg" />
     </item>
     <item>
-      <title>P1030770</title>
-      <description></description>
+      <title>LuLu the Dog. Bald Head Island, North Carolina</title>
+      <description>LuLu the Dog. Bald Head Island, North Carolina</description>
       <link>slides/P1030770.jpg</link>
       <media:thumbnail url="thumbs/P1030770.jpg" />
     </item>
@@ -58,20 +52,20 @@
       <media:thumbnail url="thumbs/P1030771.jpg" />
     </item>
     <item>
-      <title>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</title>
-      <description>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</description>
+      <title>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</title>
+      <description>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</description>
       <link>slides/P1030774.jpg</link>
       <media:thumbnail url="thumbs/P1030774.jpg" />
     </item>
     <item>
-      <title>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</title>
-      <description>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</description>
+      <title>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</title>
+      <description>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</description>
       <link>slides/P1030775.jpg</link>
       <media:thumbnail url="thumbs/P1030775.jpg" />
     </item>
     <item>
-      <title>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</title>
-      <description>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</description>
+      <title>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</title>
+      <description>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</description>
       <link>slides/P1030783.jpg</link>
       <media:thumbnail url="thumbs/P1030783.jpg" />
     </item>
@@ -82,8 +76,8 @@
       <media:thumbnail url="thumbs/P1030785.jpg" />
     </item>
     <item>
-      <title>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</title>
-      <description>&quot;Old Baldy&quot; Lighthouse, Bald Head Island, North Carolina</description>
+      <title>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</title>
+      <description>"Old Baldy" Lighthouse, Bald Head Island, North Carolina</description>
       <link>slides/P1030791.jpg</link>
       <media:thumbnail url="thumbs/P1030791.jpg" />
     </item>
@@ -94,22 +88,10 @@
       <media:thumbnail url="thumbs/P1030794.jpg" />
     </item>
     <item>
-      <title>Bald Head Island, North Carolina</title>
-      <description>Bald Head Island, North Carolina</description>
+      <title>A friendly alligator? Is that a thing?</title>
+      <description>A friendly alligator? Is that a thing?</description>
       <link>slides/P1030796.jpg</link>
       <media:thumbnail url="thumbs/P1030796.jpg" />
     </item>
-    <item>
-      <title>P1030797</title>
-      <description></description>
-      <link>slides/P1030797.jpg</link>
-      <media:thumbnail url="thumbs/P1030797.jpg" />
-    </item>
-    <item>
-      <title>P1030799</title>
-      <description></description>
-      <link>slides/P1030799.jpg</link>
-      <media:thumbnail url="thumbs/P1030799.jpg" />
-    </item>
-  </channel>
+    <item><title>My friends home on the island.  Great stay, as always(!!).</title><description>My friends home on the island.  Great stay, as always(!!).</description><link>slides/IMG_3659.jpeg</link><media:thumbnail url="thumbs/IMG_3659.jpeg" /></item><item><title>View from the house</title><description>View from the house</description><link>slides/IMG_3639.jpeg</link><media:thumbnail url="thumbs/IMG_3639.jpeg" /></item><item><title>Sunset from the house</title><description>Sunset from the house</description><link>slides/IMG_3624.jpeg</link><media:thumbnail url="thumbs/IMG_3624.jpeg" /></item><item><title>View from the house</title><description>View from the house</description><link>slides/IMG_3597.jpeg</link><media:thumbnail url="thumbs/IMG_3597.jpeg" /></item><item><title>View from inside the house</title><description>View from inside the house</description><link>slides/IMG_3596.jpeg</link><media:thumbnail url="thumbs/IMG_3596.jpeg" /></item><item><title>Sunset from the house</title><description>Sunset from the house</description><link>slides/IMG_3592.jpeg</link><media:thumbnail url="thumbs/IMG_3592.jpeg" /></item></channel>
 </rss>

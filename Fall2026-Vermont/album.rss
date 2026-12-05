@@ -52,12 +52,6 @@
       <media:thumbnail url="thumbs/IMG_3218.jpg" />
     </item>
     <item>
-      <title>IMG_3167</title>
-      <description />
-      <link>slides/IMG_3167.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3167.jpg" />
-    </item>
-    <item>
       <title>IMG_3168</title>
       <description />
       <link>slides/IMG_3168.jpg</link>
@@ -82,22 +76,10 @@
       <media:thumbnail url="thumbs/IMG_3232.jpg" />
     </item>
     <item>
-      <title>IMG_3234</title>
-      <description />
-      <link>slides/IMG_3234.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3234.jpg" />
-    </item>
-    <item>
       <title>IMG_3235</title>
       <description />
       <link>slides/IMG_3235.jpg</link>
       <media:thumbnail url="thumbs/IMG_3235.jpg" />
-    </item>
-    <item>
-      <title>IMG_3236</title>
-      <description />
-      <link>slides/IMG_3236.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3236.jpg" />
     </item>
     <item>
       <title>IMG_3238</title>
@@ -112,12 +94,6 @@
       <media:thumbnail url="thumbs/IMG_3240.jpg" />
     </item>
     <item>
-      <title>IMG_3241</title>
-      <description />
-      <link>slides/IMG_3241.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3241.jpg" />
-    </item>
-    <item>
       <title>IMG_3242</title>
       <description />
       <link>slides/IMG_3242.jpg</link>
@@ -128,12 +104,6 @@
       <description />
       <link>slides/IMG_3244.jpg</link>
       <media:thumbnail url="thumbs/IMG_3244.jpg" />
-    </item>
-    <item>
-      <title>IMG_3245</title>
-      <description />
-      <link>slides/IMG_3245.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3245.jpg" />
     </item>
     <item>
       <title>IMG_3247</title>
@@ -178,34 +148,10 @@
       <media:thumbnail url="thumbs/IMG_3258.jpg" />
     </item>
     <item>
-      <title>IMG_3259</title>
-      <description />
-      <link>slides/IMG_3259.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3259.jpg" />
-    </item>
-    <item>
-      <title>IMG_3260</title>
-      <description />
-      <link>slides/IMG_3260.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3260.jpg" />
-    </item>
-    <item>
       <title>IMG_3261</title>
       <description />
       <link>slides/IMG_3261.jpg</link>
       <media:thumbnail url="thumbs/IMG_3261.jpg" />
-    </item>
-    <item>
-      <title>IMG_3263</title>
-      <description />
-      <link>slides/IMG_3263.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3263.jpg" />
-    </item>
-    <item>
-      <title>IMG_3265</title>
-      <description />
-      <link>slides/IMG_3265.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3265.jpg" />
     </item>
     <item>
       <title>IMG_3267</title>
@@ -268,12 +214,6 @@
       <media:thumbnail url="thumbs/IMG_3277.jpg" />
     </item>
     <item>
-      <title>IMG_3278</title>
-      <description />
-      <link>slides/IMG_3278.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3278.jpg" />
-    </item>
-    <item>
       <title>IMG_3280</title>
       <description />
       <link>slides/IMG_3280.jpg</link>
@@ -298,16 +238,16 @@
       <media:thumbnail url="thumbs/IMG_3287.jpg" />
     </item>
     <item>
-      <title>IMG_3288</title>
-      <description />
-      <link>slides/IMG_3288.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3288.jpg" />
-    </item>
-    <item>
       <title>IMG_3289</title>
       <description />
       <link>slides/IMG_3289.jpg</link>
       <media:thumbnail url="thumbs/IMG_3289.jpg" />
+    </item>
+    <item>
+      <title>IMG_3288</title>
+      <description />
+      <link>slides/IMG_3288.jpg</link>
+      <media:thumbnail url="thumbs/IMG_3288.jpg" />
     </item>
     <item>
       <title>IMG_3290</title>
@@ -345,11 +285,11 @@
       <link>slides/IMG_3295.jpg</link>
       <media:thumbnail url="thumbs/IMG_3295.jpg" />
     </item>
-    <item>
-      <title>IMG_3204</title>
+    <item><title>P1030617_1</title><description /><link>slides/P1030617_1.JPG</link><media:thumbnail url="thumbs/P1030617_1.JPG" /></item><item><title>PA040011_1</title><description /><link>slides/PA040011_1.jpg</link><media:thumbnail url="thumbs/PA040011_1.jpg" /></item><item><title>P1030614_1</title><description /><link>slides/P1030614_1.JPG</link><media:thumbnail url="thumbs/P1030614_1.JPG" /></item><item><title>P1030608</title><description /><link>slides/P1030608.jpg</link><media:thumbnail url="thumbs/P1030608.jpg" /></item><item><title>P1030612</title><description /><link>slides/P1030612.JPG</link><media:thumbnail url="thumbs/P1030612.JPG" /></item><item><title>P1030615_1</title><description /><link>slides/P1030615_1.JPG</link><media:thumbnail url="thumbs/P1030615_1.JPG" /></item><item><title>P1030616_1</title><description /><link>slides/P1030616_1.JPG</link><media:thumbnail url="thumbs/P1030616_1.JPG" /></item><item><title>Autumn Garden Overlooking a Mountain Valley</title><description /><link>slides/Autumn%20Garden%20Overlooking%20a%20Mountain%20Valley.png</link><media:thumbnail url="thumbs/Autumn%20Garden%20Overlooking%20a%20Mountain%20Valley.png" /></item><item><title>PA040002</title><description /><link>slides/PA040002.jpg</link><media:thumbnail url="thumbs/PA040002.jpg" /></item><item><title>PA040005</title><description /><link>slides/PA040005.jpg</link><media:thumbnail url="thumbs/PA040005.jpg" /></item><item><title>PA040006</title><description /><link>slides/PA040006.jpg</link><media:thumbnail url="thumbs/PA040006.jpg" /></item><item><title>PA040007</title><description /><link>slides/PA040007.jpg</link><media:thumbnail url="thumbs/PA040007.jpg" /></item><item><title>PA040009</title><description /><link>slides/PA040009.jpg</link><media:thumbnail url="thumbs/PA040009.jpg" /></item><item><title>PA040011</title><description /><link>slides/PA040011.jpg</link><media:thumbnail url="thumbs/PA040011.jpg" /></item><item><title>PA040016_1</title><description /><link>slides/PA040016_1.jpg</link><media:thumbnail url="thumbs/PA040016_1.jpg" /></item><item><title>PA040017_1</title><description /><link>slides/PA040017_1.jpg</link><media:thumbnail url="thumbs/PA040017_1.jpg" /></item><item><title>PA040018_1</title><description /><link>slides/PA040018_1.jpg</link><media:thumbnail url="thumbs/PA040018_1.jpg" /></item><item><title>PA040019</title><description /><link>slides/PA040019.jpg</link><media:thumbnail url="thumbs/PA040019.jpg" /></item><item><title>PA040023_1</title><description /><link>slides/PA040023_1.jpg</link><media:thumbnail url="thumbs/PA040023_1.jpg" /></item><item><title>PA040024</title><description /><link>slides/PA040024.jpg</link><media:thumbnail url="thumbs/PA040024.jpg" /></item><item><title>PA040028_1</title><description /><link>slides/PA040028_1.jpg</link><media:thumbnail url="thumbs/PA040028_1.jpg" /></item><item><title>PA050031_1</title><description /><link>slides/PA050031_1.jpg</link><media:thumbnail url="thumbs/PA050031_1.jpg" /></item><item><title>PA040027_1</title><description /><link>slides/PA040027_1.jpg</link><media:thumbnail url="thumbs/PA040027_1.jpg" /></item><item><title>PA040026_1</title><description /><link>slides/PA040026_1.jpg</link><media:thumbnail url="thumbs/PA040026_1.jpg" /></item><item>
+      <title>IMG_3278</title>
       <description />
-      <link>slides/IMG_3204.jpg</link>
-      <media:thumbnail url="thumbs/IMG_3204.jpg" />
+      <link>slides/IMG_3278.jpg</link>
+      <media:thumbnail url="thumbs/IMG_3278.jpg" />
     </item>
-  <item><title>P1030617_1</title><description /><link>slides/P1030617_1.JPG</link><media:thumbnail url="thumbs/P1030617_1.JPG" /></item><item><title>PA040011_1</title><description /><link>slides/PA040011_1.jpg</link><media:thumbnail url="thumbs/PA040011_1.jpg" /></item><item><title>P1030614_1</title><description /><link>slides/P1030614_1.JPG</link><media:thumbnail url="thumbs/P1030614_1.JPG" /></item><item><title>P1030608</title><description /><link>slides/P1030608.jpg</link><media:thumbnail url="thumbs/P1030608.jpg" /></item><item><title>P1030612</title><description /><link>slides/P1030612.JPG</link><media:thumbnail url="thumbs/P1030612.JPG" /></item><item><title>P1030615_1</title><description /><link>slides/P1030615_1.JPG</link><media:thumbnail url="thumbs/P1030615_1.JPG" /></item><item><title>P1030616_1</title><description /><link>slides/P1030616_1.JPG</link><media:thumbnail url="thumbs/P1030616_1.JPG" /></item><item><title>Autumn Garden Overlooking a Mountain Valley</title><description /><link>slides/Autumn%20Garden%20Overlooking%20a%20Mountain%20Valley.png</link><media:thumbnail url="thumbs/Autumn%20Garden%20Overlooking%20a%20Mountain%20Valley.png" /></item><item><title>PA040002</title><description /><link>slides/PA040002.jpg</link><media:thumbnail url="thumbs/PA040002.jpg" /></item><item><title>PA040005</title><description /><link>slides/PA040005.jpg</link><media:thumbnail url="thumbs/PA040005.jpg" /></item><item><title>PA040006</title><description /><link>slides/PA040006.jpg</link><media:thumbnail url="thumbs/PA040006.jpg" /></item><item><title>PA040007</title><description /><link>slides/PA040007.jpg</link><media:thumbnail url="thumbs/PA040007.jpg" /></item><item><title>PA040009</title><description /><link>slides/PA040009.jpg</link><media:thumbnail url="thumbs/PA040009.jpg" /></item><item><title>PA040011</title><description /><link>slides/PA040011.jpg</link><media:thumbnail url="thumbs/PA040011.jpg" /></item><item><title>PA040016_1</title><description /><link>slides/PA040016_1.jpg</link><media:thumbnail url="thumbs/PA040016_1.jpg" /></item><item><title>PA040017_1</title><description /><link>slides/PA040017_1.jpg</link><media:thumbnail url="thumbs/PA040017_1.jpg" /></item><item><title>PA040018_1</title><description /><link>slides/PA040018_1.jpg</link><media:thumbnail url="thumbs/PA040018_1.jpg" /></item><item><title>PA040019</title><description /><link>slides/PA040019.jpg</link><media:thumbnail url="thumbs/PA040019.jpg" /></item><item><title>PA040023_1</title><description /><link>slides/PA040023_1.jpg</link><media:thumbnail url="thumbs/PA040023_1.jpg" /></item><item><title>PA040024</title><description /><link>slides/PA040024.jpg</link><media:thumbnail url="thumbs/PA040024.jpg" /></item><item><title>PA040026_1</title><description /><link>slides/PA040026_1.jpg</link><media:thumbnail url="thumbs/PA040026_1.jpg" /></item><item><title>PA040027_1</title><description /><link>slides/PA040027_1.jpg</link><media:thumbnail url="thumbs/PA040027_1.jpg" /></item><item><title>PA040028_1</title><description /><link>slides/PA040028_1.jpg</link><media:thumbnail url="thumbs/PA040028_1.jpg" /></item><item><title>PA050031_1</title><description /><link>slides/PA050031_1.jpg</link><media:thumbnail url="thumbs/PA050031_1.jpg" /></item><item><title>PA050035_1</title><description /><link>slides/PA050035_1.jpg</link><media:thumbnail url="thumbs/PA050035_1.jpg" /></item></channel>
+    <item><title>PA050035_1</title><description /><link>slides/PA050035_1.jpg</link><media:thumbnail url="thumbs/PA050035_1.jpg" /></item></channel>
 </rss>
